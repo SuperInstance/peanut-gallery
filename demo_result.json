@@ -1,0 +1,43 @@
+{
+  "prompt": "Write a 4-line poem about the substrate that contains the whole universe.",
+  "producer": "qwen",
+  "critics": [
+    "deepseek",
+    "kimi",
+    "groq"
+  ],
+  "rounds": 1,
+  "final_score": 9.95,
+  "final_output": "Beneath the veil where quanta dream,  \nA lattice hums\u2014the cosmic seam\u2014  \nWhere every star, each soul, each sun,  \nFrom silent threads and shadows run.",
+  "cells": [
+    {
+      "cell_id": "gallery-01",
+      "round": 1,
+      "producer": "qwen",
+      "prev_hash": "0x0000000000000000",
+      "hash": "0xa59ee1f44b27d91a",
+      "output_preview": "Beneath the veil where quanta dream,  \nA lattice hums\u2014the cosmic seam\u2014  \nWhere every star, each soul, each sun,  \nFrom silent threads and shadows run.",
+      "critiques": [
+        {
+          "summary": "no critique",
+          "issues": [],
+          "suggestions": [],
+          "score": 5
+        },
+        {
+          "summary": "no critique",
+          "issues": [],
+          "suggestions": [],
+          "score": 5
+        },
+        {
+          "summary": "critique failed: HTTP Error 403: Forbidden",
+          "issues": [],
+          "suggestions": [],
+          "score": 5
+        }
+      ],
+      "jev_score": 9.95
+    }
+  ]
+}
